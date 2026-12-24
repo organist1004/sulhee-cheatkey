@@ -19,7 +19,13 @@ Hold a modifier key, and a sheet appears with all the menu keyboard shortcuts of
 
 ## Screenshots
 
-<!-- Screenshots coming soon. -->
+<p>
+<img src="screenshots/CheatKey_Screenshot_1_Safari.png" width="32%">
+<img src="screenshots/CheatKey_Screenshot_2_Finder.png" width="32%">
+<img src="screenshots/CheatKey_Screenshot_3_Hover.png" width="32%">
+</p>
+
+*Shown with Korean macOS menus — CheatKey mirrors your app's own menu language and supports both EN/KO UI.*
 
 ## Requirements
 
@@ -28,7 +34,7 @@ Hold a modifier key, and a sheet appears with all the menu keyboard shortcuts of
 
 ## Install
 
-1. Download `CheatKey-1.0.0.zip` from the [latest release](https://github.com/organist1004/sulhee-cheatkey/releases/latest) and unzip it.
+1. Download `CheatKey-1.0.4.zip` from the [latest release](https://github.com/organist1004/sulhee-cheatkey/releases/latest) and unzip it.
 2. Move `CheatKey.app` to your Applications folder and launch it.
 3. CheatKey needs the Accessibility permission to read the front app's menus. On first launch it shows a short guide: open **System Settings → Privacy & Security → Accessibility** and turn on CheatKey. It starts working the moment the permission is granted — no restart needed.
 
@@ -69,7 +75,7 @@ Command 키를 길게 누르면 지금 쓰는 앱의 메뉴 단축키를 전부 
 
 ### 설치
 
-1. [최신 릴리스](https://github.com/organist1004/sulhee-cheatkey/releases/latest)에서 `CheatKey-1.0.0.zip`을 받아 압축을 풀어요.
+1. [최신 릴리스](https://github.com/organist1004/sulhee-cheatkey/releases/latest)에서 `CheatKey-1.0.4.zip`을 받아 압축을 풀어요.
 2. `CheatKey.app`을 응용 프로그램 폴더로 옮기고 실행해요.
 3. 앞 앱의 메뉴를 읽으려면 접근성 권한이 필요해요. 처음 실행하면 안내 창이 뜨니, **시스템 설정 → 개인정보 보호 및 보안 → 접근성**에서 CheatKey를 켜 주세요. 권한이 허용되는 즉시 재시작 없이 동작해요.
 
