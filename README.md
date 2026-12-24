@@ -38,7 +38,7 @@ Hold a modifier key, and a sheet appears with all the menu keyboard shortcuts of
 2. Move `CheatKey.app` to your Applications folder and launch it.
 3. CheatKey needs the Accessibility permission to read the front app's menus. On first launch it shows a short guide: open **System Settings → Privacy & Security → Accessibility** and turn on CheatKey. It starts working the moment the permission is granted — no restart needed.
 
-Note: this release is signed with an Apple Developer ID. If macOS still warns on first launch, right-click the app and choose **Open**.
+Note: this release is signed with an Apple Developer ID and notarized by Apple, so it opens with a double-click — no warnings.
 
 ## Privacy
 
