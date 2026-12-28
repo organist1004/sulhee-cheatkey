@@ -46,7 +46,11 @@ CheatKey collects no data at all. There is no server, no tracking, and no third-
 
 ## Donationware
 
-CheatKey is free to use. If it saves you time, you can support its development with a donation via [organist.kr](https://organist.kr). The source code is not published.
+CheatKey is free to use. If it saves you time, you can support its development with a voluntary PayPal donation — scan the QR code:
+
+<img src="assets/paypal-qr.png" width="180" alt="PayPal donation QR">
+
+The source code is not published.
 
 ---
 
@@ -85,4 +89,8 @@ CheatKey는 어떤 데이터도 수집하지 않아요. 서버도, 추적도, �
 
 ### 도네이션웨어
 
-CheatKey는 무료로 쓸 수 있어요. 도움이 됐다면 [organist.kr](https://organist.kr)에서 후원으로 개발을 응원해 주세요. 소스 코드는 공개하지 않아요.
+CheatKey는 무료로 쓸 수 있어요. 도움이 됐다면 PayPal QR 코드로 자발적 후원을 하실 수 있습니다.
+
+<img src="assets/paypal-qr.png" width="180" alt="PayPal 후원 QR">
+
+소스 코드는 공개하지 않아요.
